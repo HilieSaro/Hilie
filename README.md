@@ -28,16 +28,35 @@ body {
    background-color: navy;
    }
 
+/* 🎈 Emojis flottants */
+    .float-emoji {
+      position: fixed;
+      font-size: 4rem;
+      animation: floatUp 4s linear forwards;
+      pointer-events: none;
+      z-index: 10;
+    }
 
+@keyframes floatUp {
+      from {
+        transform: translateY(0);
+        opacity: 1;
+      }
+      to {
+        transform: translateY(-100vh);
+        opacity: 0;
+      }
+    }
+	
 </style>
 <script>
 
-	function swapImage(imgToSwap){
+function swapImage(imgToSwap){
 		imgToSwap.src = "images/triceps2.jpg";
 		imgToSwap.alt = "Vous survolez mon bouton avec votre souris !";
 	}
 
-	function swapBack(imgToSwap){
+function swapBack(imgToSwap){
 		imgToSwap.src = "images/triceps1.jpg";
 		imgToSwap.alt = "Survolez moi !";
 	}
@@ -60,6 +79,37 @@ body {
         );
     }
 </script>
+
+<script>
+    /* ---------------------------------------------------
+       🎈 Emojis flottants
+    --------------------------------------------------- */
+    function spawnEmoji() {
+      const emojis = ["🦾", "💎", "🎨", "🏋️‍♂️", "🔥", "✨", "🛡️", "💯", "😈", "🎶", "🦇","💪","⚕️"];
+      const emoji = emojis[Math.floor(Math.random() * emojis.length)];
+
+      const el = document.createElement("div");
+      el.className = "float-emoji";
+      el.textContent = emoji;
+      el.style.left = Math.random() * Math.max(0, window.innerWidth - 64) + "px";
+      el.style.bottom = "0px";
+
+      document.body.appendChild(el);
+      setTimeout(() => el.remove(), 4000);
+    }
+
+    function startEmojiAnimation() {
+      spawnEmoji();
+      setInterval(spawnEmoji, 3000);
+    }
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", startEmojiAnimation, { once: true });
+    } else {
+      startEmojiAnimation();
+    }
+</script>
+
 <!--[if lt IE 9]>
    <script src="scripts/html5-ie.js"></script>
 <![endif]-->
