@@ -1,0 +1,101 @@
+@charset "UTF-8";
+
+html {
+    background-color: #1E1E1E;
+    color: #F5F5F5;
+    font-family: "Trebuchet MS", Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+body {
+    margin: 0;
+    text-align: center;
+}
+
+/* Bannière */
+
+header img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+/* Logo */
+
+body > img {
+    margin-top: 30px;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+/* Titre */
+
+h1 {
+    color: #FF6B00;
+    font-size: 3em;
+    margin-top: 25px;
+}
+
+h2 {
+    color: #FFA64D;
+}
+
+/* Adresse e-mail */
+
+h3 {
+    background: #2B2B2B;
+    display: inline-block;
+    padding: 15px 30px;
+    border-radius: 10px;
+    border: 1px solid #FFD700;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+h3 a {
+    color: #FFD700;
+    text-decoration: none;
+}
+
+h3 a:hover {
+    color: #FFFFFF;
+}
+
+h3:hover {
+    border-color: #FFFFFF;
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+/* Ligne de séparation */
+
+hr {
+    border: 0;
+    height: 2px;
+    background: #FF6B00;
+    width: 70%;
+    margin-top: 40px;
+}
+
+/* Pied de page */
+
+footer {
+    margin-top: 40px;
+    background: #121212;
+    color: white;
+    padding: 25px;
+    border-top: 2px solid #FF6B00;
+}
+
+/* Lien Accueil */
+
+footer a {
+    color: #FF6B00;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+footer a:hover {
+    color: #FFA64D;
+}
