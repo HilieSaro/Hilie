@@ -41,6 +41,7 @@ div#content_id h1 {
 /*** Styles pour la zone d'informations ***/ 
 button {
 	background-color: #1E1E1E;
+	color: navy;
 }
 
 aside {
@@ -55,7 +56,7 @@ aside {
 
 aside p:hover {
 	padding: 2px;
-	color: navy;
+	color: #000000;
 	font-size: 2.0em;
 	width: 950px;
 }
