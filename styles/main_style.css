@@ -39,6 +39,10 @@ div#content_id h1 {
 	padding: none;
 	}
 /*** Styles pour la zone d'informations ***/ 
+button {
+	background-color: #1E1E1E;
+}
+
 aside {
 	background: #1E1E1E;
 	float: right;
