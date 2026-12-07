@@ -5,7 +5,7 @@ header, footer {
 }
 
 nav {
-	background: #ffff00;
+	background: #1E1E1E;
 	float: left;
 	padding: 5px;
 	border: solid 1px;
@@ -40,7 +40,7 @@ div#content_id h1 {
 	}
 /*** Styles pour la zone d'informations ***/ 
 aside {
-	background: #00ff00;
+	background: #1E1E1E;
 	float: right;
 	padding: 1px;
 	border: solid 1px;
