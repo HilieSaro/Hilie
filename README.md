@@ -25,7 +25,7 @@ H2 {
 
 body {   
    color: #000000;
-   background-color: navy;
+   background-color: #1E1E1E;
    }
 
 /* 🎈 Emojis flottants */
@@ -115,7 +115,7 @@ function swapBack(imgToSwap){
 <![endif]-->
 </head>
 <body>
-	<header style="background: #ffffff">
+	<header style="background: #1E1E1E">
 		<img alt="tague" src="images/tague.jpg" width="945" height="300">
 	</header>
 	<br><br>
