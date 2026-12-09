@@ -11,7 +11,6 @@ H2 {
    font-family: Arial;
    margin: 30px auto 12px auto;
    padding: 12px;
-   padding-bottom: 40px;
    width: 333px;
    border: 10px solid white;
    border-radius: 80px;
@@ -115,7 +114,7 @@ function swapBack(imgToSwap){
 	</nav>
 	<div id="content_id"><h1> ✅ BODYBUILDING</h1></div><br><br>
 	<h2> Bienvenue <img style="width: 250px; height: 250px" src="images/triceps1.jpg" onmouseover="swapImage(this);"
-onmouseout="swapBack(this);" alt="Survolez moi !"><br><br> </h2>
+onmouseout="swapBack(this);" alt="Survolez moi !"> </h2>
 	
 	<aside>
 			
