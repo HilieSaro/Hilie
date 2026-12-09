@@ -115,7 +115,8 @@ function swapBack(imgToSwap){
 	</nav>
 	<div id="content_id"><h1> ✅ BODYBUILDING</h1></div><br><br>
 	<h2> Bienvenue <img style="width: 250px; height: 250px" src="images/triceps1.jpg" onmouseover="swapImage(this);"
-onmouseout="swapBack(this);" alt="Survolez moi !"> </h2>
+onmouseout="swapBack(this);" alt="Survolez moi !"><br><br> </h2>
+	
 	<aside>
 			
 	</aside>
