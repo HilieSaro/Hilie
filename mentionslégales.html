@@ -6,6 +6,27 @@
 <meta name="description" content="page sur les mentions légales du site saro ">
 <meta name="keywords" content="saro.html, mentions légales, saro hilie, auteurs, editeurs, adresse Web">
 <title>saro: mentions légales</title>
+	<script>
+    function afficherPosition() {
+        var gps = navigator.geolocation.getCurrentPosition(
+           function(position){
+                var resultat = '';
+                var proprietesUtiles = ['latitude', 'longitude', 'accuracy', 'altitude', 'altitudeAccuracy', 'heading', 'speed'];
+                for (let i = 0; i < proprietesUtiles.length; i++){
+                    let key = proprietesUtiles[i];
+                    if (position.coords[key] !== undefined){
+                        resultat += key + ': ' + position.coords[key] + '<br>';
+                    }
+                }
+                document.getElementById('resultat').innerHTML = resultat;
+            }
+        );
+    }
+	</script>
+
+<!--[if lt IE 9]>
+   	<script src="../scripts/html5-ie.js"></script>
+<![endif]-->	
 </head>
 <body>
 <h3>Mentions légales</h3>
@@ -21,6 +42,12 @@
 			<li><a href="contact.html">Contact</a></li>
 		</ul>
 	</nav>
+
+	<aside>
+               <p><button onclick="afficherPosition()">Clique pour voir les informations de localisation de ta connexion.</button><br><A HREF="https://www.coordonnees-gps.fr/">💎 vérifie si tu es à la maison?</A>
+    <div id="resultat"></div>
+    </p>
+	</aside>
 	
 <footer>
 <img style="width: 25px; height: 25px" src="images/w3cx.jpg" alt="CSS Valide !" />
