@@ -91,7 +91,7 @@ function swapBack(imgToSwap){
        🎈 Emojis flottants
     --------------------------------------------------- */
     function spawnEmoji() {
-      const emojis = ["🦾", "💎", "🎨", "🏋️‍♂️", "🔥", "✨", "🛡️", "💯", "😈", "🎶", "🦇","💪","⚕️"];
+      const emojis = ["🦾", "💎", "🎨", "🏋️‍♂️", "🔥", "✨", "🛡️", "💯", "😈", "🎶", "🦇","💪","⚕️","🦿","🏅"];
       const emoji = emojis[Math.floor(Math.random() * emojis.length)];
 
       const el = document.createElement("div");
