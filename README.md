@@ -5,23 +5,43 @@
 <link rel="stylesheet" href="styles/main_style.css">
 <style type="text/css">
 
-H2 {
-   transform: rotate(-360deg);
-   font-size: 3em;
-   font-family: Arial;
-   margin: 30px auto 12px auto;
-   padding: 12px;
-   width: 333px;
-   border: 10px solid white;
-   border-radius: 80px;
-   }
+.titre-bienvenue {
+text-decoration: underline;
+text-align: center;
+color: white;
 
-H2 {
-   text-decoration: underline;
-   text-align:center;
-   opacity: ;
-   color: white;
-   }
+font-size: 2em;
+
+margin-top: 10px;
+margin-bottom: 20px;
+}
+
+.carte-bienvenue {
+
+ width: 333px;
+
+margin: 30px auto;
+
+padding: 20px;
+
+text-align: center;
+
+border: 10px solid white;
+border-radius: 80px;
+
+background: transparent;
+
+box-sizing: border-box;
+}
+
+.photo-bienvenue {
+
+display: block;
+
+margin: auto;
+
+border-radius: 10px;
+}
 
 body {   
    color: #000000;
@@ -94,7 +114,7 @@ function swapBack(imgToSwap){
     }
 </script>
 
-<!--[if lt IE 9]>
+	<!--[if lt IE 9]>
    <script src="scripts/html5-ie.js"></script>
 <![endif]-->
 </head>
@@ -113,8 +133,21 @@ function swapBack(imgToSwap){
 			</ul>
 	</nav>
 	<div id="content_id"><h1> ✅ BODYBUILDING</h1></div><br><br>
-	<h2> Bienvenue <img style="width: 250px; height: 250px" src="images/triceps1.jpg" onmouseover="swapImage(this);"
-onmouseout="swapBack(this);" alt="Survolez moi !"> </h2>
+	<div class="carte-bienvenue">
+
+<h2 class="titre-bienvenue">
+        Bienvenue
+    </h2>
+
+<img
+        class="photo-bienvenue"
+        style="width:250px;height:250px"
+        src="images/triceps1.jpg"
+        onmouseover="swapImage(this);"
+        onmouseout="swapBack(this);"
+        alt="Survolez moi !" />
+
+</div>
 	
 	<aside>
 			
