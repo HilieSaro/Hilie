@@ -62,23 +62,7 @@ function swapBack(imgToSwap){
 	}
 
 </script>
-<script>
-    function afficherPosition() {
-        var gps = navigator.geolocation.getCurrentPosition(
-           function(position){
-                var resultat = '';
-                var proprietesUtiles = ['latitude', 'longitude', 'accuracy', 'altitude', 'altitudeAccuracy', 'heading', 'speed'];
-                for (let i = 0; i < proprietesUtiles.length; i++){
-                    let key = proprietesUtiles[i];
-                    if (position.coords[key] !== undefined){
-                        resultat += key + ': ' + position.coords[key] + '<br>';
-                    }
-                }
-                document.getElementById('resultat').innerHTML = resultat;
-            }
-        );
-    }
-</script>
+
 
 <script>
     /* ---------------------------------------------------
@@ -132,10 +116,7 @@ function swapBack(imgToSwap){
 	<h2> Bienvenue <img style="width: 250px; height: 250px" src="images/triceps1.jpg" onmouseover="swapImage(this);"
 onmouseout="swapBack(this);" alt="Survolez moi !"> </h2>
 	<aside>
-			<p><button onclick="afficherPosition()">Clique pour voir les informations de localisation de ta connexion.</button><br><A HREF="https://www.coordonnees-gps.fr/">💎 vérifie si tu es
-				à la maison?</A>
-    <div id="resultat"></div>
-    </p>
+			
 	</aside>
 
 <footer>
