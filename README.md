@@ -14,6 +14,8 @@ font-size: 2em;
 
 margin-top: 10px;
 margin-bottom: 20px;
+
+border: none !important;
 }
 
 .carte-bienvenue {
