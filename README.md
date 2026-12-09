@@ -11,6 +11,7 @@ H2 {
    font-family: Arial;
    margin: 30px auto 12px auto;
    padding: 12px;
+   padding-bottom: 40px;
    width: 333px;
    border: 10px solid white;
    border-radius: 80px;
