@@ -44,7 +44,7 @@ button {
 	color: black;
 }
 
-aside {
+#aside {
 	background: #1E1E1E;
 	float: right;
 	padding: 1px;
@@ -54,7 +54,7 @@ aside {
 	margin-right: 1em;
 }
 
-aside p:hover {
+#aside p:hover {
 	padding: 2px;
 	color: #000000;
 	font-size: 2.0em;
