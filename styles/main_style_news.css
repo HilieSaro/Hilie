@@ -94,3 +94,10 @@ a {
 a:hover {
     color: #FFA64D;
 }
+
+/*** Curseur interactif des boutons ***/
+
+#myButton,
+#animator {
+    cursor: pointer;
+}
